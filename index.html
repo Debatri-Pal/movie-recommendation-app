@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 🔍 Navbar / Search -->
+    <header class="navbar">
+        <h1>🎬 MovieApp</h1>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <button id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <!-- 🎥 Movies Section -->
+    <section class="movies-section">
+        <h2>Search Results</h2>
+        <div id="moviesContainer" class="movies-grid"></div>
+    </section>
+
+    <!-- ⭐ Recommended Section -->
+    <section class="movies-section">
+        <h2>Recommended Movies</h2>
+        <div id="recommendedContainer" class="movies-grid"></div>
+    </section>
+
+    <!-- ❤️ Favorites Section -->
+    <section class="movies-section">
+        <h2>Your Favorites</h2>
+        <div id="favoritesContainer" class="movies-grid"></div>
+    </section>
+
+    <!-- 🎬 Movie Details Modal -->
+    <div id="movieModal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+
+            <div id="movieDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
